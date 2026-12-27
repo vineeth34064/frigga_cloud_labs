@@ -146,6 +146,4 @@ Codex assisted with the initial implementation, styling, documentation, and auto
 - Demo MongoDB is for local development. Use a managed or independently operated MongoDB instance with backups for durable use.
 - Fonts are loaded from Google Fonts with local fallbacks; the application remains usable offline once its local services and dependencies are available.
 
-## Demonstration and submission
 
-Follow [the demo walkthrough](docs/DEMO.md) for a two-minute presentation and implementation discussion. Complete the four real Code0 review activities, replace pending log entries with evidence, then publish the repository as public and send its URL to the recruiter. No email is sent automatically.
