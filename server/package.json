@@ -1,0 +1,20 @@
+{
+  "name": "@launchpad/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../.env src/index.js",
+    "start": "node --env-file-if-exists=../.env src/index.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "dependencies": {
+    "express": "^5.2.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^9.13.6",
+    "zod": "^4.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.0"
+  }
+}
